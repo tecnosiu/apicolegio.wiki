@@ -1,4 +1,4 @@
-**# Wiki**
+### **# Wiki**
 Ejemplos de consumo en Postman de la Apicolegio
 
 ## 1. Obtener todos los estudiantes 
@@ -69,6 +69,6 @@ http://127.0.0.1:8000/api/notas/3
 Método: DELETE
 http://127.0.0.1:8000/api/notas/3
 
-##11. Buscar todas las notas del un estudiantes con id=1
+## 11. Buscar todas las notas del un estudiantes con id=1
 Método: GET
 http://127.0.0.1:8000/api/notas_estudiante/1
